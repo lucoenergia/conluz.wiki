@@ -14,7 +14,8 @@ Conluz sincroniza con OMIE diariamente para obtener los precio de la energía de
 
 Los precios podrán ser posteriormente consultados a través del endpoint `GET /api/v1/prices`
 
---------------------------------- English --------------------------------------------------
+-------------------------------------------------- English --------------------------------------------------
+
 Within the framework of energy communities, understanding the price of energy is essential for efficient resource management and economic self-sufficiency. The sale of energy surplus enables communities to self-finance, freeing them from relying solely on external subsidies. Additionally, this sale generates income that can be reinvested in improving local energy infrastructure and other community development projects.
 
 Conluz allows daily access to energy prices by consulting the data provided by OMIE.
