@@ -164,5 +164,7 @@ Click New and select Import in the dropdown menu. Enter the dashboard’s ID and
 Depending on our node exporter configuration, some panels may not function correctly. To learn how to configure node exporter to emit the required metrics, please see the [node_exporter GitHub repo](https://github.com/prometheus/node_exporter).
 
 
-
+# References
+* [Monitoring on Raspberry Pi with Node Exporter, Prometheus, and Grafana](https://easycode.page/monitoring-on-raspberry-pi-with-node-exporter-prometheus-and-grafana)
+* [Monitoring a Linux host with Prometheus, Node Exporter, and Docker Compose](https://grafana.com/docs/grafana-cloud/send-data/metrics/metrics-prometheus/prometheus-config-examples/docker-compose-linux/#monitoring-a-linux-host-with-prometheus-node-exporter-and-docker-compose)
 
