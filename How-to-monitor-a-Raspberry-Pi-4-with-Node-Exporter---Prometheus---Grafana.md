@@ -143,7 +143,7 @@ To fix this, we'll need to ensure proper ownership of the `grafana_data` directo
 
 Once Grafana is up an running, we should open it by navigating to http://localhost:3000.
 
-Step 3: Verify that metrics are being ingested
+# Step 4: Verify that metrics are being ingested
 
 In this step, you’ll query out Prometheus metrics from Grafana.
 
