@@ -1,3 +1,5 @@
 ----------------- English below -----------------
+
 La producción de energía renovable implica generar energía a partir de fuentes naturales inagotables o de rápida regeneración, como solar, eólica, hidroeléctrica, geotérmica y biomasa. Es crucial para las comunidades energéticas por su sostenibilidad ambiental, seguridad energética, independencia energética, desarrollo económico local e innovación tecnológica. Medir esta producción es vital para monitorear, gestionar, planificar, expandir, cumplir normativas y garantizar transparencia en las comunidades energéticas.
 
+The production of renewable energy involves generating power from inexhaustible or rapidly regenerating natural sources such as solar, wind, hydroelectric, geothermal, and biomass. It is crucial for energy communities due to its environmental sustainability, energy security, energy independence, local economic development, and technological innovation. Measuring this production is vital for monitoring, managing, planning, expanding, complying with regulations, and ensuring transparency within energy communities.
