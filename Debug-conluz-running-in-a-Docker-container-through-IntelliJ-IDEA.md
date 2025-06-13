@@ -27,6 +27,6 @@
     - Evaluate expressions
     - View the call stack
 
-The debugger will connect to your application running in the Docker container, and you'll have full debugging capabilities (https://www.jetbrains.com/help/idea/2025.1/docker-tutorial-tomcat-debug.html#-40old5_46](https://www.jetbrains.com/help/idea/2025.1/docker-tutorial-tomcat-debug.html#-40old5_46).
+The debugger will connect to your application running in the Docker container, and you'll have full debugging capabilities [https://www.jetbrains.com/help/idea/2025.1/docker-tutorial-tomcat-debug.html#-40old5_46](https://www.jetbrains.com/help/idea/2025.1/docker-tutorial-tomcat-debug.html#-40old5_46).
 
 Remember that the `suspend=n` option in the JAVA_OPTS means that your application will start running immediately without waiting for the debugger to connect. If you want the application to wait for the debugger before starting, you can change it to `suspend=y`.
