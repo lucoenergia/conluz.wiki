@@ -4,7 +4,7 @@
 
 ### 📱 Application
 
-**[Glossary](application/Glossary.md)**
+**[Glossary](application/Glossary)**
 
 **Data Import**
 - [Load Users](application/How-to-load-a-list-of-users)
