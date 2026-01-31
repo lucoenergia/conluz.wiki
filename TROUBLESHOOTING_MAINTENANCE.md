@@ -1,6 +1,6 @@
 # Troubleshooting and Maintenance
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)**
 
 ## Table of Contents
 
@@ -24,7 +24,7 @@
 
 This document provides comprehensive troubleshooting guidance and ongoing maintenance procedures for the MQTT Bastion Host setup. It covers common issues you may encounter during operation, their diagnostic steps, causes, and solutions. The maintenance section outlines regular tasks to keep your bastion host secure and running optimally.
 
-For setup instructions and architecture details, refer to the [main MQTT Bastion Setup Guide](MQTT_BASTION_SETUP_GUIDE.md).
+For setup instructions and architecture details, refer to the [main MQTT Bastion Setup Guide](MQTT_BASTION_SETUP_GUIDE).
 
 ---
 
@@ -446,4 +446,4 @@ Any persistent attackers? Geographic patterns? Time-based patterns?
 
 ---
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)**

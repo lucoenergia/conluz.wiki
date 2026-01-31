@@ -1,6 +1,6 @@
 # Security Monitoring and Logging
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: Router Port Forwarding](ROUTER_PORT_FORWARDING.md)** | **[Next: Testing and Verification →](TESTING_VERIFICATION.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: Router Port Forwarding](ROUTER_PORT_FORWARDING)** | **[Next: Testing and Verification →](TESTING_VERIFICATION)**
 
 This document covers **Phase 5** of the MQTT Bastion setup: implementing comprehensive security monitoring and logging to detect and respond to security incidents.
 
@@ -260,9 +260,9 @@ sudo chmod +x /usr/local/bin/disk-usage-alert.sh
 Once you have monitoring and logging configured, proceed to **Phase 6: Testing & Verification** to validate your complete MQTT Bastion setup.
 
 **Next steps:**
-- [Testing and Verification](TESTING_VERIFICATION.md) - Validate the complete setup with comprehensive tests
-- [Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md) - Return to the overview
+- [Testing and Verification](TESTING_VERIFICATION) - Validate the complete setup with comprehensive tests
+- [Back to Main Guide](MQTT_BASTION_SETUP_GUIDE) - Return to the overview
 
 ---
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: Router Port Forwarding](ROUTER_PORT_FORWARDING.md)** | **[Next: Testing and Verification →](TESTING_VERIFICATION.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: Router Port Forwarding](ROUTER_PORT_FORWARDING)** | **[Next: Testing and Verification →](TESTING_VERIFICATION)**

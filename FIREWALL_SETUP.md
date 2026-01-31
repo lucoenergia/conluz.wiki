@@ -1,6 +1,6 @@
 # Firewall Setup and Configuration
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: Network Discovery](NETWORK_DISCOVERY.md)** | **[Next: SSH Hardening →](SSH_HARDENING.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: Network Discovery](NETWORK_DISCOVERY)** | **[Next: SSH Hardening →](SSH_HARDENING)**
 
 ## Overview
 
@@ -249,6 +249,16 @@ echo "  sudo tail -f /var/log/firewall/blocked.log"
 echo ""
 EOF
 ```
+
+**Note on Additional Outbound Ports:**
+
+The firewall configuration above allows only essential ports required for system operation (DNS, NTP, HTTP/HTTPS). If you plan to implement email alerts for monitoring (covered in [Advanced Security - Section 7.3](ADVANCED_SECURITY.md#73-set-up-monitoring-alerts)), you will need to add port 587 (SMTP with STARTTLS) to the OUTPUT rules.
+
+Detailed instructions for testing email delivery and modifying the firewall script are provided in [Advanced Security - Section 7.3.1](ADVANCED_SECURITY.md#731-testing-and-enabling-email-delivery).
+
+By default, port 587 is **not** included in the firewall rules to maintain the principle of least privilege. Only add this port if you need email notification functionality.
+
+---
 
 **Script Design Decisions:**
 
@@ -509,8 +519,8 @@ Expected output:
 
 Congratulations! You have successfully configured the firewall to isolate the Raspberry Pi from the local network while maintaining Internet access and controlled inbound services.
 
-**Next Step**: Proceed to [Phase 3: SSH Hardening](SSH_HARDENING.md) to secure SSH access with key-based authentication, disable password login, and implement additional security measures.
+**Next Step**: Proceed to [Phase 3: SSH Hardening](SSH_HARDENING) to secure SSH access with key-based authentication, disable password login, and implement additional security measures.
 
 ---
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: Network Discovery](NETWORK_DISCOVERY.md)** | **[Next: SSH Hardening →](SSH_HARDENING.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: Network Discovery](NETWORK_DISCOVERY)** | **[Next: SSH Hardening →](SSH_HARDENING)**

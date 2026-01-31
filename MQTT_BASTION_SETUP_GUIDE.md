@@ -217,7 +217,7 @@ The phase also covers techniques for discovering devices on your local network w
 - Learn methods to discover device IP addresses on local networks
 - Verify current firewall status before making changes
 
-**For detailed step-by-step instructions, see [Phase 1: Network Discovery](NETWORK_DISCOVERY.md)**
+**For detailed step-by-step instructions, see [Phase 1: Network Discovery](NETWORK_DISCOVERY)**
 
 ---
 
@@ -239,7 +239,7 @@ The implementation includes mechanisms for rule persistence across reboots, auto
 - Configure logging for security monitoring
 - Test carefully with backup access before committing changes
 
-**For detailed step-by-step instructions, see [Phase 2: Firewall Setup](FIREWALL_SETUP.md)**
+**For detailed step-by-step instructions, see [Phase 2: Firewall Setup](FIREWALL_SETUP)**
 
 ---
 
@@ -261,7 +261,7 @@ Additionally, you'll set up fail2ban protection for Mosquitto MQTT broker to det
 - Create custom fail2ban filters and jails for Mosquitto
 - Monitor and verify fail2ban is actively protecting services
 
-**For detailed step-by-step instructions, see [Phase 3: SSH Hardening](SSH_HARDENING.md)**
+**For detailed step-by-step instructions, see [Phase 3: SSH Hardening](SSH_HARDENING)**
 
 ---
 
@@ -283,9 +283,9 @@ Optionally, you can set up Cloudflare DDNS using `ddclient` to automatically upd
 - Optionally set up Cloudflare DDNS for dynamic IP handling
 - Test port forwarding from external networks
 
-**For detailed step-by-step instructions, see [Phase 4: Router Port Forwarding](ROUTER_PORT_FORWARDING.md)**
+**For detailed step-by-step instructions, see [Phase 4: Router Port Forwarding](ROUTER_PORT_FORWARDING)**
 
-**For Cloudflare DDNS setup, see [Cloudflare DDNS Configuration](CLOUDFLARE_DDNS_SETUP.md)**
+**For Cloudflare DDNS setup, see [Cloudflare DDNS Configuration](CLOUDFLARE_DDNS_SETUP)**
 
 ---
 
@@ -307,7 +307,7 @@ The phase also covers setting up disk usage monitoring to ensure logs don't cons
 - Create disk usage monitoring alerts
 - Learn to analyze logs for security incidents
 
-**For detailed step-by-step instructions, see [Phase 5: Monitoring and Logging](MONITORING_AND_LOGGING.md)**
+**For detailed step-by-step instructions, see [Phase 5: Monitoring and Logging](MONITORING_AND_LOGGING)**
 
 ---
 
@@ -330,7 +330,7 @@ The testing methodology includes both positive tests (verifying allowed traffic 
 - Verify firewall persistence survives reboots
 - Document baseline behavior for future troubleshooting
 
-**For detailed step-by-step instructions, see [Phase 6: Testing and Verification](TESTING_VERIFICATION.md)**
+**For detailed step-by-step instructions, see [Phase 6: Testing and Verification](TESTING_VERIFICATION)**
 
 ---
 
@@ -352,7 +352,7 @@ Additional topics include connection rate limiting (already implemented in Phase
 - Establish system update procedures
 - Evaluate VPN alternatives for enhanced security models
 
-**For detailed step-by-step instructions, see [Phase 7: Advanced Security](ADVANCED_SECURITY.md)**
+**For detailed step-by-step instructions, see [Phase 7: Advanced Security](ADVANCED_SECURITY)**
 
 ---
 
@@ -370,7 +370,7 @@ Ongoing maintenance is crucial for keeping the bastion host secure and operation
 
 The maintenance guide provides detailed checklists for each maintenance interval, including specific commands to run, what to look for, and how to address common findings. It also covers backup procedures, update strategies that minimize downtime, and documentation practices to ensure configuration changes are tracked.
 
-**For comprehensive troubleshooting procedures and maintenance schedules, see [Troubleshooting and Maintenance Guide](TROUBLESHOOTING_MAINTENANCE.md)**
+**For comprehensive troubleshooting procedures and maintenance schedules, see [Troubleshooting and Maintenance Guide](TROUBLESHOOTING_MAINTENANCE)**
 
 ---
 
@@ -380,29 +380,29 @@ This guide is part of a comprehensive documentation suite for the MQTT bastion h
 
 ### Core Implementation Guides
 
-- **[Network Discovery](NETWORK_DISCOVERY.md)** - Detailed procedures for discovering network configuration, identifying interfaces, determining subnets, and locating devices on your network
+- **[Network Discovery](NETWORK_DISCOVERY)** - Detailed procedures for discovering network configuration, identifying interfaces, determining subnets, and locating devices on your network
 
-- **[Firewall Setup](FIREWALL_SETUP.md)** - Complete iptables configuration guide including rule creation, rate limiting, persistence configuration, and automatic startup
+- **[Firewall Setup](FIREWALL_SETUP)** - Complete iptables configuration guide including rule creation, rate limiting, persistence configuration, and automatic startup
 
-- **[SSH Hardening](SSH_HARDENING.md)** - SSH security configuration including key-based authentication, fail2ban setup, and MQTT broker protection
+- **[SSH Hardening](SSH_HARDENING)** - SSH security configuration including key-based authentication, fail2ban setup, and MQTT broker protection
 
-- **[Router Port Forwarding](ROUTER_PORT_FORWARDING.md)** - Router configuration for port forwarding, DHCP reservations, and external access setup
+- **[Router Port Forwarding](ROUTER_PORT_FORWARDING)** - Router configuration for port forwarding, DHCP reservations, and external access setup
 
-- **[Cloudflare DDNS Setup](CLOUDFLARE_DDNS_SETUP.md)** - Dynamic DNS configuration using Cloudflare and ddclient for stable hostname resolution with dynamic IP addresses
+- **[Cloudflare DDNS Setup](CLOUDFLARE_DDNS_SETUP)** - Dynamic DNS configuration using Cloudflare and ddclient for stable hostname resolution with dynamic IP addresses
 
-- **[Monitoring and Logging](MONITORING_AND_LOGGING.md)** - Comprehensive logging setup, real-time monitoring, log rotation, and security event analysis
+- **[Monitoring and Logging](MONITORING_AND_LOGGING)** - Comprehensive logging setup, real-time monitoring, log rotation, and security event analysis
 
-- **[Testing and Verification](TESTING_VERIFICATION.md)** - Complete test suite for validating firewall rules, connectivity, and security measures
+- **[Testing and Verification](TESTING_VERIFICATION)** - Complete test suite for validating firewall rules, connectivity, and security measures
 
-- **[Advanced Security](ADVANCED_SECURITY.md)** - TLS/SSL implementation, monitoring alerts, update procedures, and alternative security architectures
+- **[Advanced Security](ADVANCED_SECURITY)** - TLS/SSL implementation, monitoring alerts, update procedures, and alternative security architectures
 
 ### Support Documentation
 
-- **[Troubleshooting and Maintenance](TROUBLESHOOTING_MAINTENANCE.md)** - Common issues, diagnostic procedures, maintenance schedules, and best practices
+- **[Troubleshooting and Maintenance](TROUBLESHOOTING_MAINTENANCE)** - Common issues, diagnostic procedures, maintenance schedules, and best practices
 
 ### Integration Guides
 
-- **[MQTT Bastion Tailscale Integration](MQTT_BASTION_TAILSCALE_INTEGRATION.md)** - Guide for integrating the MQTT bastion host with Tailscale VPN for enhanced security and simplified remote access
+- **[MQTT Bastion Tailscale Integration](MQTT_BASTION_TAILSCALE_INTEGRATION)** - Guide for integrating the MQTT bastion host with Tailscale VPN for enhanced security and simplified remote access
 
 ---
 
@@ -457,14 +457,14 @@ You've now configured a Raspberry Pi 3 Model B as a secure MQTT broker bastion h
 1. **Monitor for 24-48 hours** - Ensure stability, watch logs
 2. **Configure Shelly devices** - Point to your public IP
 3. **Update Telegraf** - Subscribe to MQTT from Pi
-4. **Implement TLS/SSL** - Critical for production use (see [Advanced Security](ADVANCED_SECURITY.md))
-5. **Consider VPN** - Better long-term security (see [Advanced Security](ADVANCED_SECURITY.md))
+4. **Implement TLS/SSL** - Critical for production use (see [Advanced Security](ADVANCED_SECURITY))
+5. **Consider VPN** - Better long-term security (see [Advanced Security](ADVANCED_SECURITY))
 
 ### Getting Help
 
 If issues arise:
-1. Check [Troubleshooting and Maintenance Guide](TROUBLESHOOTING_MAINTENANCE.md)
+1. Check [Troubleshooting and Maintenance Guide](TROUBLESHOOTING_MAINTENANCE)
 2. Review logs: `/var/log/firewall/blocked.log`, `/var/log/mosquitto/mosquitto.log`
 3. Verify firewall rules: `sudo iptables -L -v -n`
-4. Test connectivity systematically (see [Testing and Verification](TESTING_VERIFICATION.md))
+4. Test connectivity systematically (see [Testing and Verification](TESTING_VERIFICATION))
 

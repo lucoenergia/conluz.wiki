@@ -1,6 +1,6 @@
 # Network Configuration Discovery
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[Next: Firewall Setup →](FIREWALL_SETUP.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[Next: Firewall Setup →](FIREWALL_SETUP)**
 
 ---
 
@@ -8,7 +8,7 @@
 
 This document covers **Phase 1** of the MQTT Bastion Setup process: discovering your network configuration. Before implementing any security measures, you need to understand your current network setup to properly configure firewall rules and ensure the bastion host can function correctly while maintaining isolation from the local network.
 
-This is a prerequisite step for the complete [MQTT Bastion Setup Guide](MQTT_BASTION_SETUP_GUIDE.md).
+This is a prerequisite step for the complete [MQTT Bastion Setup Guide](MQTT_BASTION_SETUP_GUIDE).
 
 ---
 
@@ -181,8 +181,8 @@ In Phase 2, you will:
 - Set up persistence so firewall rules survive reboots
 - Test the firewall to ensure it's working correctly
 
-**Continue to**: [Firewall Setup Guide](FIREWALL_SETUP.md)
+**Continue to**: [Firewall Setup Guide](FIREWALL_SETUP)
 
 ---
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[Next: Firewall Setup →](FIREWALL_SETUP.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[Next: Firewall Setup →](FIREWALL_SETUP)**

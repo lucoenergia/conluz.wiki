@@ -1,6 +1,6 @@
 # Cloudflare Dynamic DNS (DDNS) Setup Guide
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)**
 
 ## Table of Contents
 
@@ -687,4 +687,4 @@ sudo journalctl -u ddclient -f
 
 ---
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)**

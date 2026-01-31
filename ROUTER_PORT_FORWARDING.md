@@ -1,6 +1,6 @@
 # Router Configuration and Port Forwarding
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: SSH Hardening](SSH_HARDENING.md)** | **[Next: Monitoring and Logging →](MONITORING_AND_LOGGING.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: SSH Hardening](SSH_HARDENING)** | **[Next: Monitoring and Logging →](MONITORING_AND_LOGGING)**
 
 ---
 
@@ -217,7 +217,7 @@ If you plan to allow MQTT access from the Internet and have a dynamic public IP 
 
 For detailed instructions on setting up Cloudflare Dynamic DNS with ddclient, see:
 
-📖 **[Cloudflare DDNS Setup Guide](CLOUDFLARE_DDNS_SETUP.md)**
+📖 **[Cloudflare DDNS Setup Guide](CLOUDFLARE_DDNS_SETUP)**
 
 The guide covers:
 - Creating a Cloudflare account and adding your domain
@@ -355,7 +355,7 @@ Once your router is configured and port forwarding is working, proceed to **Phas
 
 ## Navigation
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: SSH Hardening](SSH_HARDENING.md)** | **[Next: Monitoring and Logging →](MONITORING_AND_LOGGING.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: SSH Hardening](SSH_HARDENING)** | **[Next: Monitoring and Logging →](MONITORING_AND_LOGGING)**
 
 ---
 

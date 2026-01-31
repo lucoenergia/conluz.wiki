@@ -1,6 +1,6 @@
 # SSH Hardening and Security
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: Firewall Setup](FIREWALL_SETUP.md)** | **[Next: Router Port Forwarding →](ROUTER_PORT_FORWARDING.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: Firewall Setup](FIREWALL_SETUP)** | **[Next: Router Port Forwarding →](ROUTER_PORT_FORWARDING)**
 
 ---
 
@@ -462,10 +462,10 @@ sudo grep "Ban" /var/log/fail2ban.log | tail -20
 
 With SSH hardened and fail2ban protecting both SSH and MQTT, proceed to:
 
-**[Phase 4: Router Port Forwarding →](ROUTER_PORT_FORWARDING.md)**
+**[Phase 4: Router Port Forwarding →](ROUTER_PORT_FORWARDING)**
 
 Configure your router to forward external MQTT connections to your Pi while maintaining security.
 
 ---
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: Firewall Setup](FIREWALL_SETUP.md)** | **[Next: Router Port Forwarding →](ROUTER_PORT_FORWARDING.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: Firewall Setup](FIREWALL_SETUP)** | **[Next: Router Port Forwarding →](ROUTER_PORT_FORWARDING)**

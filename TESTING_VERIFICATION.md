@@ -1,6 +1,6 @@
 # Testing and Verification
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: Monitoring and Logging](MONITORING_AND_LOGGING.md)** | **[Next: Advanced Security →](ADVANCED_SECURITY.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: Monitoring and Logging](MONITORING_AND_LOGGING)** | **[Next: Advanced Security →](ADVANCED_SECURITY)**
 
 ---
 
@@ -515,7 +515,7 @@ After completing all phases, verify everything works:
 
 Once you have verified all tests pass and the checklist is complete, proceed to:
 
-**[Phase 7: Advanced Security →](ADVANCED_SECURITY.md)**
+**[Phase 7: Advanced Security →](ADVANCED_SECURITY)**
 
 This phase covers:
 - Enabling TLS/SSL for MQTT (CRITICAL - highly recommended)
@@ -526,4 +526,4 @@ This phase covers:
 
 ---
 
-> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE.md)** | **[← Previous: Monitoring and Logging](MONITORING_AND_LOGGING.md)** | **[Next: Advanced Security →](ADVANCED_SECURITY.md)**
+> **[⬅ Back to Main Guide](MQTT_BASTION_SETUP_GUIDE)** | **[← Previous: Monitoring and Logging](MONITORING_AND_LOGGING)** | **[Next: Advanced Security →](ADVANCED_SECURITY)**
