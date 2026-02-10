@@ -256,6 +256,8 @@ UseSTARTTLS=YES
 **Note**: Use Gmail App Password (not regular password).
 - Enable 2FA on Gmail
 - Generate App Password: https://myaccount.google.com/apppasswords
+- Copy the 16-character password (format: xxxx xxxx xxxx xxxx)
+   - Important: Remove spaces when adding to config (use: xxxxxxxxxxxxxxxx)
 
 **Create alert script:**
 ```bash
